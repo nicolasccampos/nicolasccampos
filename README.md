@@ -18,7 +18,7 @@ Sou estudante de Ciência da Computação na FECAP e busco estágio em desenvolv
 
 <table>
 <tr>
-<td width="340" valign="top"><a href="https://github.com/2026-2-NCC2/Projeto4"><img src="assets/projetos/trocaticket.png" width="320" alt="Capa do TrocaTicket" /></a></td>
+<td width="260" valign="top"><a href="https://github.com/2026-2-NCC2/Projeto4"><img src="assets/projetos/trocaticket.png" width="240" alt="Capa do TrocaTicket" /></a></td>
 <td valign="top">
 
 ### TrocaTicket
@@ -29,16 +29,22 @@ Projeto acadêmico desenvolvido por uma equipe de quatro estudantes: plataforma 
 
 **Tecnologias:**
 
-<img src="https://skillicons.dev/icons?i=react,vite,js,html,css,nodejs,express,mysql,git,github" height="32" alt="Tecnologias do TrocaTicket" />
+<img src="https://skillicons.dev/icons?i=react,vite,js,html,css,nodejs,express,mysql,git,github" height="24" alt="Tecnologias do TrocaTicket" />
 
-**Também usei:** React Router, Lucide React, JWT (jsonwebtoken), bcryptjs, Multer, Helmet e CORS
+<img src="https://img.shields.io/badge/React%20Router-30363d?style=flat" alt="React Router" />
+<img src="https://img.shields.io/badge/Lucide%20React-30363d?style=flat" alt="Lucide React" />
+<img src="https://img.shields.io/badge/JWT-30363d?style=flat" alt="JWT" />
+<img src="https://img.shields.io/badge/bcryptjs-30363d?style=flat" alt="bcryptjs" />
+<img src="https://img.shields.io/badge/Multer-30363d?style=flat" alt="Multer" />
+<img src="https://img.shields.io/badge/Helmet-30363d?style=flat" alt="Helmet" />
+<img src="https://img.shields.io/badge/CORS-30363d?style=flat" alt="CORS" />
 
-**[Repositório](https://github.com/2026-2-NCC2/Projeto4)**
+**[Repositório](https://github.com/2026-2-NCC2/Projeto4)** · **[Site publicado](https://projetotrocaticket4.alwaysdata.net/)**
 
 </td>
 </tr>
 <tr>
-<td width="340" valign="top"><a href="https://github.com/nicolasccampos/studie-and-grow"><img src="assets/projetos/studie-and-grow.png" width="320" alt="Capa do Studie and Grow" /></a></td>
+<td width="260" valign="top"><a href="https://github.com/nicolasccampos/studie-and-grow"><img src="assets/projetos/studie-and-grow.png" width="240" alt="Capa do Studie and Grow" /></a></td>
 <td valign="top">
 
 ### Studie and Grow
@@ -49,16 +55,17 @@ Caderno de estudos que sincroniza páginas do Notion, converte o conteúdo para 
 
 **Tecnologias:**
 
-<img src="https://skillicons.dev/icons?i=nodejs,js,notion,githubactions,git,github" height="32" alt="Tecnologias do Studie and Grow" />
+<img src="https://skillicons.dev/icons?i=nodejs,js,notion,githubactions,git,github" height="24" alt="Tecnologias do Studie and Grow" />
 
-**Também usei:** VitePress e Markdown
+<img src="https://img.shields.io/badge/VitePress-30363d?style=flat" alt="VitePress" />
+<img src="https://img.shields.io/badge/Markdown-30363d?style=flat" alt="Markdown" />
 
 **[Repositório](https://github.com/nicolasccampos/studie-and-grow)** · **[Site publicado](https://nicolasccampos.github.io/studie-and-grow/)**
 
 </td>
 </tr>
 <tr>
-<td width="340" valign="top"><a href="https://github.com/2026-1-NCC1/Projeto5"><img src="assets/projetos/axis-defense.png" width="320" alt="Capa do Axis Defense" /></a></td>
+<td width="260" valign="top"><a href="https://github.com/2026-1-NCC1/Projeto5"><img src="assets/projetos/axis-defense.png" width="240" alt="Capa do Axis Defense" /></a></td>
 <td valign="top">
 
 ### Axis Defense
@@ -69,16 +76,16 @@ Jogo 3D de tiro e sobrevivência para desktop, desenvolvido com Unity e C# por u
 
 **Tecnologias:**
 
-<img src="https://skillicons.dev/icons?i=cs,unity,git,github" height="32" alt="Tecnologias do Axis Defense" />
+<img src="https://skillicons.dev/icons?i=cs,unity,git,github" height="24" alt="Tecnologias do Axis Defense" />
 
-**Também usei:** Visual Studio
+<img src="https://img.shields.io/badge/Visual%20Studio-30363d?style=flat" alt="Visual Studio" />
 
 **[Repositório](https://github.com/2026-1-NCC1/Projeto5)**
 
 </td>
 </tr>
 <tr>
-<td width="340" valign="top"><a href="https://github.com/nicolasccampos/bootcamp-java-ia-itau"><img src="assets/projetos/bootcamp-java-ia.png" width="320" alt="Capa do Bootcamp Java & IA" /></a></td>
+<td width="260" valign="top"><a href="https://github.com/nicolasccampos/bootcamp-java-ia-itau"><img src="assets/projetos/bootcamp-java-ia.png" width="240" alt="Capa do Bootcamp Java & IA" /></a></td>
 <td valign="top">
 
 ### Bootcamp Java & IA — Itaú + DIO
@@ -89,7 +96,7 @@ Repositório de exercícios, desafios e projetos do bootcamp.
 
 **Tecnologias:**
 
-<img src="https://skillicons.dev/icons?i=java,spring,idea,git,github" height="32" alt="Tecnologias do Bootcamp Java e IA" />
+<img src="https://skillicons.dev/icons?i=java,spring,idea,git,github" height="24" alt="Tecnologias do Bootcamp Java e IA" />
 
 **[Repositório](https://github.com/nicolasccampos/bootcamp-java-ia-itau)**
 
