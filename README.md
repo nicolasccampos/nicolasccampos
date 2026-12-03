@@ -16,39 +16,72 @@ Sou estudante de Ciência da Computação na FECAP e busco estágio em desenvolv
 
 ## 🚀 Projetos
 
-### 📚 Studie and Grow: caderno de estudos automatizado
+<table>
+<tr>
+<td width="340" valign="top"><a href="https://github.com/2026-2-NCC2/Projeto4"><img src="assets/projetos/trocaticket.png" width="320" alt="Capa do TrocaTicket" /></a></td>
+<td valign="top">
 
-Pipeline que sincroniza anotações do Notion via API, converte o conteúdo para Markdown, gera um site com VitePress e publica no GitHub Pages com GitHub Actions.
+### TrocaTicket
 
-**Tecnologias:** `Node.js` `Notion API` `VitePress` `GitHub Actions` `GitHub Pages`
+Projeto acadêmico desenvolvido por uma equipe de quatro estudantes: plataforma web para planejamento e precificação de eventos.
 
-➡️ [Repositório](https://github.com/nicolasccampos/studie-and-grow) · [Site publicado](https://nicolasccampos.github.io/studie-and-grow/)
+**Minha participação:** defini processos e trabalhei com os requisitos e a documentação; desenvolvi grande parte do front-end, incluindo formulários, e algumas partes do back-end em JavaScript.
 
-### 🕹️ Axis Defense: projeto interdisciplinar (1º semestre · FECAP)
+**Tecnologias:** React · Vite · JavaScript · Node.js · Express · MySQL
 
-Survival shooter 3D para desktop, desenvolvido por uma equipe de quatro pessoas com Unity e C#.
+**[Repositório](https://github.com/2026-2-NCC2/Projeto4)**
 
-Atuei como líder da equipe e também participei do desenvolvimento. Organizei as responsabilidades e acompanhei as entregas usando um fluxo Kanban. O principal desafio foi coordenar o trabalho enquanto o grupo aprofundava seus conhecimentos nas tecnologias do projeto.
+</td>
+</tr>
+<tr>
+<td width="340" valign="top"><a href="https://github.com/nicolasccampos/studie-and-grow"><img src="assets/projetos/studie-and-grow.png" width="320" alt="Capa do Studie and Grow" /></a></td>
+<td valign="top">
 
-**Tecnologias:** `C#` `Unity` `Git` `GitHub`
+### Studie and Grow
 
-➡️ [Repositório](https://github.com/2026-1-NCC1/Projeto5) · ✅ Concluído
+Caderno de estudos que sincroniza páginas do Notion, converte o conteúdo para Markdown e publica um site.
 
-### 🌐 Projeto interdisciplinar web
+**Minha participação:** desenvolvi o script de sincronização e automatizei a geração e publicação do site.
 
-Aplicação web desenvolvida por uma equipe de quatro alunos, com integração entre frontend, backend e dados. Fui responsável por grande parte do frontend, incluindo formulários, por partes do backend em JavaScript e pela documentação do projeto.
+**Tecnologias:** Node.js · Notion API · VitePress · GitHub Actions
 
-`JavaScript` `HTML` `CSS` `React` `Node.js`
+**[Repositório](https://github.com/nicolasccampos/studie-and-grow)** · **[Site publicado](https://nicolasccampos.github.io/studie-and-grow/)**
 
-➡️ [Repositório](https://github.com/2026-2-NCC2/Projeto4) · ✅ Concluído
+</td>
+</tr>
+<tr>
+<td width="340" valign="top"><a href="https://github.com/2026-1-NCC1/Projeto5"><img src="assets/projetos/axis-defense.png" width="320" alt="Capa do Axis Defense" /></a></td>
+<td valign="top">
 
-### ☕ Bootcamp Java & IA (Itaú + DIO)
+### Axis Defense
 
-Repositório com exercícios, anotações, desafios e projetos do bootcamp, do básico de Java até Spring Boot e Inteligência Artificial.
+Jogo 3D de tiro e sobrevivência para desktop, desenvolvido com Unity e C# por uma equipe de quatro pessoas.
 
-**Tecnologias:** `Java` `Spring Boot` `Git` `GitHub`
+**Minha participação:** fui líder da equipe, organizei as tarefas com Kanban e também participei do desenvolvimento.
 
-➡️ [Repositório](https://github.com/nicolasccampos/bootcamp-java-ia-itau) · 🔄 Em andamento
+**Tecnologias:** C# · Unity · Git · GitHub
+
+**[Repositório](https://github.com/2026-1-NCC1/Projeto5)**
+
+</td>
+</tr>
+<tr>
+<td width="340" valign="top"><a href="https://github.com/nicolasccampos/bootcamp-java-ia-itau"><img src="assets/projetos/bootcamp-java-ia.png" width="320" alt="Capa do Bootcamp Java & IA" /></a></td>
+<td valign="top">
+
+### Bootcamp Java & IA — Itaú + DIO
+
+Repositório de exercícios, desafios e projetos do bootcamp.
+
+**Status:** em andamento
+
+**Tecnologias:** Java · Spring Boot · Git · GitHub
+
+**[Repositório](https://github.com/nicolasccampos/bootcamp-java-ia-itau)**
+
+</td>
+</tr>
+</table>
 
 ## 📊 Estatísticas do GitHub
 
