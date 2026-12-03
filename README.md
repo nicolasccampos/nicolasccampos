@@ -27,7 +27,11 @@ Projeto acadêmico desenvolvido por uma equipe de quatro estudantes: plataforma 
 
 **Minha participação:** defini processos e trabalhei com os requisitos e a documentação; desenvolvi grande parte do front-end, incluindo formulários, e algumas partes do back-end em JavaScript.
 
-**Tecnologias:** React · Vite · JavaScript · Node.js · Express · MySQL
+**Tecnologias:**
+
+<img src="https://skillicons.dev/icons?i=react,vite,js,html,css,nodejs,express,mysql,git,github" height="32" alt="Tecnologias do TrocaTicket" />
+
+**Também usei:** React Router, Lucide React, JWT (jsonwebtoken), bcryptjs, Multer, Helmet e CORS
 
 **[Repositório](https://github.com/2026-2-NCC2/Projeto4)**
 
@@ -43,7 +47,11 @@ Caderno de estudos que sincroniza páginas do Notion, converte o conteúdo para 
 
 **Minha participação:** desenvolvi o script de sincronização e automatizei a geração e publicação do site.
 
-**Tecnologias:** Node.js · Notion API · VitePress · GitHub Actions
+**Tecnologias:**
+
+<img src="https://skillicons.dev/icons?i=nodejs,js,notion,githubactions,git,github" height="32" alt="Tecnologias do Studie and Grow" />
+
+**Também usei:** VitePress e Markdown
 
 **[Repositório](https://github.com/nicolasccampos/studie-and-grow)** · **[Site publicado](https://nicolasccampos.github.io/studie-and-grow/)**
 
@@ -59,7 +67,11 @@ Jogo 3D de tiro e sobrevivência para desktop, desenvolvido com Unity e C# por u
 
 **Minha participação:** fui líder da equipe, organizei as tarefas com Kanban e também participei do desenvolvimento.
 
-**Tecnologias:** C# · Unity · Git · GitHub
+**Tecnologias:**
+
+<img src="https://skillicons.dev/icons?i=cs,unity,git,github" height="32" alt="Tecnologias do Axis Defense" />
+
+**Também usei:** Visual Studio
 
 **[Repositório](https://github.com/2026-1-NCC1/Projeto5)**
 
@@ -75,7 +87,9 @@ Repositório de exercícios, desafios e projetos do bootcamp.
 
 **Status:** em andamento
 
-**Tecnologias:** Java · Spring Boot · Git · GitHub
+**Tecnologias:**
+
+<img src="https://skillicons.dev/icons?i=java,spring,idea,git,github" height="32" alt="Tecnologias do Bootcamp Java e IA" />
 
 **[Repositório](https://github.com/nicolasccampos/bootcamp-java-ia-itau)**
 
