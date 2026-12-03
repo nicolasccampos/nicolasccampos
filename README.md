@@ -100,7 +100,7 @@ Repositório de exercícios, desafios e projetos do bootcamp.
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats-7q8i.vercel.app/api?username=nicolasccampos&show_icons=true&theme=dark&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&hide_border=true&cache_seconds=7200&hide_rank=true" alt="Estatísticas do GitHub" />
+  <img width="49%" src="https://github-readme-stats-quebrado.vercel.app/api?username=nicolasccampos" alt="Estatísticas do GitHub" />
   <img width="49%" src="https://streak-stats.demolab.com/?user=nicolasccampos&theme=dark&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&hide_border=true&cache_seconds=86400" alt="Sequência de contribuições no GitHub" />
 </p>
 <p align="center">
